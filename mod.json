@@ -1,0 +1,12 @@
+{
+    "geode": "6.1.0",
+    "gd": { "win": "2.2091", "android": "2.2091", "mac": "2.2091" },
+    "id": "milano997.swift-click-fix",
+    "name": "Swift Click Fix",
+    "version": "v1.0.0",
+    "developer": "milano997",
+    "description": "Restores same-step click and release.",
+    "settings": {
+        "enabled": { "type": "bool", "name": "Enable Swift Click Fix", "default": true }
+    }
+}
